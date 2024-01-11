@@ -3,7 +3,7 @@
 ### Code Management Practices
 ### [Code of Conduct](https://github.com/denmanlab/dlab/wiki/Code-of-Conduct)
 ### Data Management
-### Expectations
+### [Expectations](https://github.com/denmanlab/dlab/wiki/Expectations)
 ### External Data
 ### Inventory
 ### Lab Meetings
