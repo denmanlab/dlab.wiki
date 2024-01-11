@@ -1,4 +1,4 @@
-# [Home](https://github.com/denmanlab/dlab/wiki)
+# [Home](https://github.com/denmanlab/dlab/wiki/Denman-Lab-Wiki)
 ### [Canon](https://github.com/denmanlab/dlab/wiki/Canon)
 ### Code Management Practices
 ### [Code of Conduct](https://github.com/denmanlab/dlab/wiki/Code-of-Conduct)
