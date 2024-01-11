@@ -4,5 +4,6 @@ This wiki is the repository where we try to keep a lot of institutional lab know
 Dan's office: 7103, Research Complex 1 North
 Vivarium: 415; HRR: 201B, 201C
 
-For general lab info, choose [Wiki](https://osf.io/szch3/wiki) above or wiki sections in the right sidebar.
-For science-related project info, expand the Components Wiki pages on the left <---
+For general lab info, choose wiki sections in the right sidebar.
+Find science-related project info in the Projects section of the sidebar.
+Lab members can accumulate their own wiki pages in the People section of the sidebar below that
