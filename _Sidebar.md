@@ -1,1 +1,12 @@
 # Sections
+## Canon
+## Code Management Practices
+## Code of Conduct
+## Data Management
+## Expectations
+## External Data
+## Inventory
+## Lab Meetings
+## Onboarding
+## Python | Computing
+## Useful Links
