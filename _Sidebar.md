@@ -1,5 +1,5 @@
 # Lab
-### Canon
+### [Canon](https://github.com/denmanlab/dlab/wiki/Canon)
 ### Code Management Practices
 ### Code of Conduct
 ### Data Management
