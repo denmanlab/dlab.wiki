@@ -1,7 +1,7 @@
 # Lab
 ### [Canon](https://github.com/denmanlab/dlab/wiki/Canon)
 ### Code Management Practices
-### Code of Conduct
+### [Code of Conduct](https://github.com/denmanlab/dlab/wiki/Code-of-Conduct)
 ### Data Management
 ### Expectations
 ### External Data
