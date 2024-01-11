@@ -12,5 +12,5 @@
 ### Useful Links
 
 # Projects
-
+### [Electrical Stimulation Specificity](https://github.com/denmanlab/dlab/wiki/Electrical-Stimulation-Specificity)
 # People
